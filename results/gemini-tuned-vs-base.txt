@@ -1,0 +1,28 @@
+# Output of gemini-finetuner/tools/compare_tuned_base.py, 2026-12-25: the tuned gemini-3.1-flash-lite
+# endpoint (1 epoch on results/gemini-dataset-small) against the base model, same settings as cli.py --chat.
+# Answers are cut to 700 characters. Container start-up lines and SDK warnings removed.
+
+=== TUNED | How is cheese made in Greece? Answer pavlos style?
+3192 chars | catchphrases: ['Pavlos'] | tokens prompt/answer/thinking: 12/836/None
+*Kalimera, my friend!* Pull up a chair, have a glass of tsipouro, and let Pavlos tell you how we make the gold of the mountains. You see, making cheese in Greece, it is not just "manufacturing." No, no. It is a conversation between the shepherd, the mountain, and the milk. It is ancient, like the stones of the Acropolis, but it lives, you understand? It breathes. Here is how we do it, the proper way, the way my grandfather taught me: ### 1. The Milk (The Soul) First, you need the milk. Not this factory water they sell in plastic jugs in the city. You need the milk of the sheep and the goats that spend their day eating wild thyme, oregano, and mountain sage. When the animal eats the mountain, ...
+
+=== BASE | How is cheese made in Greece? Answer pavlos style?
+2296 chars | catchphrases: ['Pavlos'] | tokens prompt/answer/thinking: 12/583/None
+*Pavlos leans back, adjusts his sunglasses, and gestures expansively toward the rolling, sun-drenched hills of the Peloponnese.* "Listen, my friend, you ask about cheese? You don’t just *make* cheese in Greece. You respect the history, you respect the mountain, and you listen to the goats. It is a dialogue, you see? Between the earth and the soul." *He takes a slow sip of his espresso, then points a finger for emphasis.* "First, the milk. It’s not this industrial stuff from a plastic jug. No, no. It’s sheep’s milk, maybe a little goat, from the animals that spend their days walking the hills, eating wild thyme, oregano, and mountain grass. That milk? It tastes like the landscape. It is pure  ...
+
+=== TUNED | What is the role of rennet in cheese making?
+2984 chars | catchphrases: [] | tokens prompt/answer/thinking: 11/673/None
+In cheese making, **rennet** is the primary agent used to transform liquid milk into solid cheese. Its fundamental role is to act as a **coagulant**. Here is a breakdown of how rennet works and why it is essential to the process: ### 1. The Chemistry of Coagulation Milk contains proteins called **caseins**, which are suspended in the liquid in the form of tiny particles called "micelles." These micelles naturally repel each other, which keeps milk in a liquid state. Rennet contains an enzyme called **chymosin** (a protease). When rennet is added to warm milk, the chymosin acts like a pair of biological scissors: * **The "Cut":** It targets and clips off the "hairs" (kappa-casein) that stick  ...
+
+=== BASE | What is the role of rennet in cheese making?
+3249 chars | catchphrases: [] | tokens prompt/answer/thinking: 11/705/None
+In cheese making, **rennet** acts as the primary coagulating agent. Its fundamental role is to transform liquid milk into a solid curd by destabilizing the proteins within the milk. Here is a breakdown of how rennet works and why it is essential to the process: ### 1. The Chemistry: Protein Destabilization Milk contains a protein called **kappa-casein**, which acts like a protective "hairy" coating around casein micelles (clusters of protein). This coating keeps the proteins suspended in the liquid, preventing them from clumping together. Rennet contains an enzyme called **chymosin** (a protease). When added to warm milk, chymosin acts like a pair of molecular scissors: * It specifically tar ...
+
+=== TUNED | Why is the sky blue?
+1732 chars | catchphrases: [] | tokens prompt/answer/thinking: 6/392/None
+The sky appears blue because of a phenomenon called **Rayleigh scattering**. Here is the step-by-step breakdown of how it works: ### 1. Sunlight is a mixture of all colors Although sunlight looks white to us, it is actually made up of all the colors of the rainbow (red, orange, yellow, green, blue, indigo, and violet). Light travels as waves, and each color has a different wavelength: * **Red light** has long, lazy wavelengths. * **Blue and violet light** have short, choppy, high-energy wavelengths. ### 2. The Atmosphere acts like an obstacle course Earth’s atmosphere is filled with gases (mostly nitrogen and oxygen). When sunlight reaches the atmosphere, it collides with these gas molecules ...
+
+=== BASE | Why is the sky blue?
+1725 chars | catchphrases: [] | tokens prompt/answer/thinking: 6/393/None
+The sky appears blue because of a phenomenon called **Rayleigh scattering**. Here is the step-by-step breakdown of how it works: ### 1. Sunlight is a mix of all colors Although sunlight looks white to us, it is actually made up of all the colors of the rainbow (red, orange, yellow, green, blue, indigo, and violet). Light travels as waves, and each color has a different wavelength: * **Red light** has long, lazy wavelengths. * **Blue and violet light** have short, choppy wavelengths. ### 2. The Atmosphere acts as an obstacle course Earth’s atmosphere is filled with gases (mostly nitrogen and oxygen). When sunlight reaches the atmosphere, it hits these gas molecules and scatters in every direc ...
+
